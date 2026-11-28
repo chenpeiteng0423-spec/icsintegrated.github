@@ -5,6 +5,11 @@ const root = new URL(script.dataset.root, document.baseURI);
 const params = new URLSearchParams(location.search);
 const query = (params.get("keyword") || "").trim().slice(0, 100);
 const language = document.documentElement.lang.split("-")[0];
+if (language === "en" && document.documentElement.dataset.edition === "polished") {
+  for (const link of document.querySelectorAll('a[href$="certificate.html"]')) {
+    if (link.textContent.trim().toLowerCase() === "iso certificate") link.textContent = "Company registration";
+  }
+}
 
 function action(element, label, activate) {
   if (!element) return;
@@ -279,6 +284,30 @@ function setupQuantity(box) {
   }
   field.addEventListener("input", update);
   field.addEventListener("keydown", event => { if (event.key === "Enter") link.click(); });
+  update();
+}
+
+function setupDirectory(form) {
+  const input = form.elements.keyword;
+  const directory = form.closest("main");
+  const rows = [...directory.querySelectorAll("[data-directory-row]")];
+  const status = directory.querySelector("[role=status]");
+  if (!rows.length) return;
+  function filter() {
+    const terms = input.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+    let matches = 0;
+    for (const row of rows) {
+      const description = (row.textContent + " " + (row.dataset.search || "")).toLocaleLowerCase();
+      row.hidden = !terms.every(term => description.includes(term));
+      if (!row.hidden) matches++;
+    }
+    status.textContent = terms.length ? (matches ? String(matches) : form.dataset.empty) : "";
+  }
+  input.addEventListener("input", filter);
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    filter();
+  });
 }
 
 async function searchProducts(section) {
@@ -467,5 +496,6 @@ for (const box of document.querySelectorAll(".product_details_ic_99710 .rfq")) s
 const search = document.querySelector("main[data-search-page]");
 if (search) searchProducts(search);
 for (const form of document.querySelectorAll("form[data-filter]")) setupFilter(form);
+for (const form of document.querySelectorAll("form[data-directory-filter]")) setupDirectory(form);
 const rfq = document.querySelector("form[data-rfq]");
 if (rfq) setupRfq(rfq);
