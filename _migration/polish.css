@@ -640,6 +640,14 @@ html[data-edition="polished"] :is(a, button, input, select, textarea) { -webkit-
   margin: 0;
   float: none;
 }
+.classify_ic_99710 .nc-category-table :is(th,td):first-child { width: 72px; }
+.classify_ic_99710 .nc-category-table :is(th,td):last-child { width: 149px; }
+.classify_ic_99710 .content-main .r-box .nc-category-table th { background: var(--light); color: var(--ink); }
+.classify_ic_99710 .content-main .r-box .nc-category-table td .text_1 {
+  display: block;
+  padding-block: 10px;
+  overflow-wrap: anywhere;
+}
 .nc-catalog-side a[aria-current="page"] { background: var(--light); color: var(--accent); font-weight: 650; }
 .product_details_ic_99710 > .content-main {
   display: grid;
@@ -722,6 +730,7 @@ html[data-edition="polished"] :is(a, button, input, select, textarea) { -webkit-
   font-style: normal;
   font-size: 1rem;
   margin-bottom: 14px;
+  text-align: start;
 }
 .footer_ic_99710 .footer-main .item :is(.info-wrap,a,p,label,span,li),
 .footer_ic_99710 .privacy-pollcy,
@@ -829,6 +838,7 @@ html[data-edition="polished"] :is(a, button, input, select, textarea) { -webkit-
   .footer_ic_99710 .footer-main { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
   .footer_ic_99710 .footer-main > :is(.conactus,.aboutus) { grid-column: 1 / -1; }
   .footer_ic_99710 .footer-main .aboutus .info-wrap { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .footer_ic_99710 .privacy-pollcy { padding-inline: 42px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .nc-hero-content { animation: migration-appear 200ms ease-out; }
