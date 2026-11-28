@@ -1,0 +1,81 @@
+.gtr-container-k7p2x9 {
+    font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 15px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.gtr-container-k7p2x9 .gtr-table-wrapper {
+    overflow-x: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.gtr-container-k7p2x9 table {
+    width: 100%;
+    border-collapse: collapse !important;
+    border-spacing: 0 !important;
+    margin-bottom: 0 !important;
+    border: 1px solid #e0e0e0 !important;
+    font-size: 14px !important;
+    color: #333 !important;
+    table-layout: auto;
+    min-width: 500px;
+}
+
+.gtr-container-k7p2x9 table th,
+.gtr-container-k7p2x9 table td {
+    padding: 8px 12px !important;
+    border: 1px solid #e0e0e0 !important;
+    text-align: left !important;
+    vertical-align: top !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+    box-sizing: border-box;
+}
+
+.gtr-container-k7p2x9 table tr:nth-child(even) {
+    background-color: #f9f9f9 !important;
+}
+
+.gtr-container-k7p2x9 table tr:hover {
+    background-color: #eef !important;
+}
+
+.gtr-container-k7p2x9 table td:first-child {
+    font-weight: bold !important;
+    color: #222 !important;
+    white-space: nowrap;
+}
+
+.gtr-container-k7p2x9 table a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.gtr-container-k7p2x9 table a:hover {
+    text-decoration: underline;
+}
+
+.gtr-container-k7p2x9 table input[type="checkbox"] {
+    margin: 0;
+    vertical-align: middle;
+    transform: scale(1.1);
+}
+
+@media (min-width: 768px) {
+    .gtr-container-k7p2x9 table {
+        min-width: unset;
+    }
+    .gtr-container-k7p2x9 table td:first-child {
+        width: 30%;
+    }
+    .gtr-container-k7p2x9 table td:nth-child(2) {
+        width: 50%;
+    }
+    .gtr-container-k7p2x9 table td:nth-child(3) {
+        width: 20%;
+    }
+}

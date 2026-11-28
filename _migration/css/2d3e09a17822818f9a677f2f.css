@@ -1,0 +1,91 @@
+
+    .gtr-container-semicond-collab-7b2d9e {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        padding: 15px;
+        box-sizing: border-box;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e p {
+        font-size: 14px;
+        margin-bottom: 1em;
+        text-align: left;
+        word-break: normal;
+        overflow-wrap: normal;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e .gtr-heading {
+        font-size: 18px;
+        font-weight: bold;
+        margin-top: 1.5em;
+        margin-bottom: 1em;
+        color: #0056b3; /* A professional blue for headings */
+        text-align: left;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e ol,
+    .gtr-container-semicond-collab-7b2d9e ul {
+        list-style: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        margin-bottom: 1em !important;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e li {
+        font-size: 14px;
+        margin-bottom: 0.5em;
+        position: relative;
+        padding-left: 25px; /* Space for custom markers */
+        text-align: left;
+        word-break: normal;
+        overflow-wrap: normal;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e ol li::before {
+        content: counter(list-item) ".";
+        counter-increment: none; /* Prevent double increment */
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-weight: bold;
+        color: #0056b3;
+        width: 20px;
+        text-align: right;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e ul li::before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: #0056b3;
+        font-size: 1.2em;
+        line-height: 1;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e strong {
+        font-weight: bold;
+    }
+
+    /* PC Layout */
+    @media (min-width: 768px) {
+        .gtr-container-semicond-collab-7b2d9e {
+            padding: 25px 50px;
+            max-width: 960px; /* Constrain width for better readability on large screens */
+            margin: 0 auto; /* Center the component */
+        }
+
+        .gtr-container-semicond-collab-7b2d9e .gtr-heading {
+            font-size: 20px;
+            margin-top: 2em;
+            margin-bottom: 1.2em;
+        }
+
+        .gtr-container-semicond-collab-7b2d9e p,
+        .gtr-container-semicond-collab-7b2d9e li {
+            font-size: 15px;
+        }
+    }

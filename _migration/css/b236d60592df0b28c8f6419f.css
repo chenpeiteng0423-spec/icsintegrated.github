@@ -1,0 +1,91 @@
+
+    .gtr-container-semicond-collab-7b2d9e {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        couleur: #333;
+        hauteur de ligne: 1.6;
+        remplissage: 15px;
+        box-sizing: border-box;
+        largeur maximale: 100%;
+        débordement-x: hidden;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e p {
+        taille de police: 14px;
+        marge-bas: 1em;
+        alignement du texte: gauche;
+        césure de mot: normal;
+        débordement-enveloppement: normal;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e .gtr-heading {
+        taille de police: 18px;
+        gras de la police: gras;
+        marge-haut: 1.5em;
+        marge-bas: 1em;
+        couleur: #0056b3; /* Un bleu professionnel pour les titres */
+        alignement du texte: gauche;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e ol,
+    .gtr-container-semicond-collab-7b2d9e ul {
+        style de liste: aucun !important;
+        marge: 0 !important;
+        remplissage: 0 !important;
+        marge-bas: 1em !important;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e li {
+        taille de police: 14px;
+        marge-bas: 0.5em;
+        position: relative;
+        remplissage-gauche: 25px; /* Espace pour les marqueurs personnalisés */
+        alignement du texte: gauche;
+        césure de mot: normal;
+        débordement-enveloppement: normal;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e ol li::before {
+        contenu: counter(list-item) ".";
+        incrément de compteur: aucun; /* Empêcher le double incrément */
+        position: absolue;
+        gauche: 0;
+        haut: 0;
+        gras de la police: gras;
+        couleur: #0056b3;
+        largeur: 20px;
+        alignement du texte: droit;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e ul li::before {
+        contenu: "•";
+        position: absolue;
+        gauche: 0;
+        haut: 0;
+        couleur: #0056b3;
+        taille de police: 1.2em;
+        hauteur de ligne: 1;
+    }
+
+    .gtr-container-semicond-collab-7b2d9e strong {
+        gras de la police: gras;
+    }
+
+    /* Disposition PC */
+    @media (min-largeur: 768px) {
+        .gtr-container-semicond-collab-7b2d9e {
+            remplissage: 25px 50px;
+            largeur maximale: 960px; /* Restreindre la largeur pour une meilleure lisibilité sur les grands écrans */
+            marge: 0 auto; /* Centrer le composant */
+        }
+
+        .gtr-container-semicond-collab-7b2d9e .gtr-heading {
+            taille de police: 20px;
+            marge-haut: 2em;
+            marge-bas: 1.2em;
+        }
+
+        .gtr-container-semicond-collab-7b2d9e p,
+        .gtr-container-semicond-collab-7b2d9e li {
+            taille de police: 15px;
+        }
+    }

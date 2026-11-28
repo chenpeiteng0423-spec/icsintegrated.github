@@ -1,0 +1,23 @@
+
+    .gtr-container-7f8d9e {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .gtr-container-7f8d9e p {
+        font-size: 14px;
+        text-align: left !important;
+        margin-top: 0;
+        margin-bottom: 1em;
+        word-break: normal;
+        overflow-wrap: normal;
+    }
+
+    @media (min-width: 768px) {
+        .gtr-container-7f8d9e {
+            padding: 20px;
+        }
+    }

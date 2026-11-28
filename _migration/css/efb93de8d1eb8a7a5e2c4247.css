@@ -1,0 +1,21 @@
+.gtr-container-hjk456 {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #333;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .gtr-container-hjk456 p {
+        text-align: left;
+        margin: 0;
+        padding: 0;
+    }
+
+    .gtr-container-hjk456 img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }

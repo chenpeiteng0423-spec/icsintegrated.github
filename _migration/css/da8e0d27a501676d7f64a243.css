@@ -1,0 +1,19 @@
+
+.gtr-container-1a2b3c {
+  font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+  color: #333;
+  padding: 15px;
+  line-height: 1.6;
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.gtr-container-1a2b3c p {
+  font-size: 14px;
+  text-align: left !important;
+  margin: 0;
+  padding: 0;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}

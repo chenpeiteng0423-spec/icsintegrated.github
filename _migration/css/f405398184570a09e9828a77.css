@@ -1,0 +1,90 @@
+.gtr-container-x7y8z9 {
+  font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+.gtr-container-x7y8z9 p {
+  text-align: left !important;
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+.gtr-container-x7y8z9 .gtr-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.gtr-container-x7y8z9 table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ccc !important;
+  min-width: 500px; /* Ensure table has a minimum width for scrolling on small screens */
+}
+
+.gtr-container-x7y8z9 th,
+.gtr-container-x7y8z9 td {
+  padding: 8px 12px;
+  border: 1px solid #ccc !important;
+  text-align: left;
+  vertical-align: top;
+  font-size: 14px;
+  line-height: 1.6;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.gtr-container-x7y8z9 tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.gtr-container-x7y8z9 tr td:first-child {
+  font-weight: bold;
+  color: #333;
+  width: 30%; /* Adjust width for key column */
+}
+
+.gtr-container-x7y8z9 tr td:nth-child(2) {
+  width: 45%; /* Adjust width for value column */
+}
+
+.gtr-container-x7y8z9 tr td:nth-child(3) {
+  display: none; /* Hide checkbox column on mobile by default */
+  width: 25%; /* Adjust width for checkbox column */
+  text-align: center;
+}
+
+.gtr-container-x7y8z9 label {
+  display: inline-block;
+  margin-bottom: 0;
+}
+
+.gtr-container-x7y8z9 input[type="checkbox"] {
+  margin: 0;
+  padding: 0;
+  vertical-align: middle;
+}
+
+.gtr-container-x7y8z9 a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.gtr-container-x7y8z9 a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .gtr-container-x7y8z9 table {
+    min-width: auto; /* Remove min-width on larger screens */
+  }
+
+  .gtr-container-x7y8z9 tr td:nth-child(3) {
+    display: table-cell !important; /* Show checkbox column on PC */
+  }
+}

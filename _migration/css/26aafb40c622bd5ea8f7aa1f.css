@@ -1,0 +1,22 @@
+.gtr-container-k7p2m9 {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        padding: 15px;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .gtr-container-k7p2m9 img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto; /* Центрировать изображение, если оно меньше своего контейнера */
+    }
+
+    /* Адаптация для ПК */
+    @media (min-width: 768px) {
+        .gtr-container-k7p2m9 {
+            padding: 20px;
+        }
+    }

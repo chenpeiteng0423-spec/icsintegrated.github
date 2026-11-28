@@ -1,0 +1,107 @@
+.gtr-container-spec489 {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .gtr-container-spec489 .gtr-table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .gtr-container-spec489 table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 0;
+        min-width: 600px;
+    }
+
+    .gtr-container-spec489 table,
+    .gtr-container-spec489 th,
+    .gtr-container-spec489 td {
+        border: 1px solid #d0d0d0 !important;
+        padding: 8px 12px;
+        text-align: left;
+        vertical-align: middle;
+        font-size: 14px;
+        word-break: normal;
+        overflow-wrap: normal;
+    }
+
+    .gtr-container-spec489 thead th {
+        font-weight: bold;
+        color: #0056b3;
+        background-color: #e9ecef;
+    }
+
+    .gtr-container-spec489 tbody tr:nth-child(even) {
+        background-color: #f8f8f8;
+    }
+
+    .gtr-container-spec489 td:first-child {
+        font-weight: bold;
+        color: #0056b3;
+    }
+
+    .gtr-container-spec489 label {
+        display: inline-block;
+        margin-bottom: 0;
+    }
+
+    .gtr-container-spec489 input[type="checkbox"] {
+        margin: 0;
+        padding: 0;
+        vertical-align: middle;
+    }
+
+    .gtr-container-spec489 button {
+        border: none;
+        background: none;
+        color: #007bff;
+        text-decoration: underline;
+        cursor: pointer;
+        padding: 0;
+        font-size: 14px;
+        transition: color 0.15s ease-in-out;
+    }
+
+    .gtr-container-spec489 button:hover {
+        color: #0056b3;
+    }
+
+    .gtr-container-spec489 a {
+        color: #007bff;
+        text-decoration: underline;
+        transition: color 0.15s ease-in-out;
+    }
+
+    .gtr-container-spec489 a:hover {
+        color: #0056b3;
+    }
+
+    .gtr-container-spec489 abbr {
+        text-decoration: dotted underline;
+        cursor: help;
+    }
+
+    .gtr-container-spec489 .gtr-checkbox-col {
+        display: none !important;
+    }
+
+    @media (min-width: 768px) {
+        .gtr-container-spec489 .gtr-checkbox-col {
+            display: table-cell !important;
+            width: 20%;
+        }
+
+        .gtr-container-spec489 td:first-child {
+            width: 30%;
+        }
+
+        .gtr-container-spec489 td:nth-child(2) {
+            width: 50%;
+        }
+    }

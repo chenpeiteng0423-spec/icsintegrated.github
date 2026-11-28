@@ -1,0 +1,109 @@
+.gtr-container-f7h9k2 {
+    font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    padding: 15px;
+    overflow-x: hidden;
+}
+
+.gtr-container-f7h9k2 p {
+    text-align: left;
+    margin-bottom: 1em;
+}
+
+.gtr-container-f7h9k2 .gtr-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.gtr-container-f7h9k2 table {
+    width: 100%;
+    border-collapse: collapse !important;
+    border-spacing: 0 !important;
+    min-width: 600px; /* Ensure table has a minimum width for scrolling on small screens */
+}
+
+.gtr-container-f7h9k2 table,
+.gtr-container-f7h9k2 th,
+.gtr-container-f7h9k2 td {
+    border: 1px solid #d0d0d0 !important;
+    padding: 10px 12px !important;
+    text-align: left !important;
+    vertical-align: middle !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+}
+
+.gtr-container-f7h9k2 th {
+    font-weight: bold !important;
+    color: #000;
+}
+
+.gtr-container-f7h9k2 tr:nth-child(even) {
+    background-color: #f8f8f8; /* Light zebra striping */
+}
+
+.gtr-container-f7h9k2 tr:hover {
+    background-color: #eef; /* Subtle hover effect */
+}
+
+.gtr-container-f7h9k2 td:first-child {
+    font-weight: bold; /* Make attribute names bold */
+    color: #555;
+    width: 35%; /* Adjust column width for better readability */
+}
+
+.gtr-container-f7h9k2 td:nth-child(2) {
+    width: 45%; /* Adjust column width for better readability */
+}
+
+.gtr-container-f7h9k2 td:last-child {
+    width: 20%; /* Adjust column width for better readability */
+    text-align: center !important;
+}
+
+.gtr-container-f7h9k2 input[type="checkbox"] {
+    margin: 0;
+    vertical-align: middle;
+    transform: scale(1.2); /* Slightly larger checkbox */
+    cursor: pointer;
+}
+
+.gtr-container-f7h9k2 a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.gtr-container-f7h9k2 a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile-specific adjustments */
+@media (max-width: 767px) {
+    .gtr-container-f7h9k2 td:last-child {
+        display: none; /* Hide checkbox column on small screens */
+    }
+    .gtr-container-f7h9k2 table {
+        min-width: 400px; /* Adjust min-width for smaller screens if needed */
+    }
+    .gtr-container-f7h9k2 td:first-child,
+    .gtr-container-f7h9k2 td:nth-child(2) {
+        width: auto; /* Allow columns to adjust naturally */
+    }
+}
+
+/* PC-specific adjustments */
+@media (min-width: 768px) {
+    .gtr-container-f7h9k2 .gtr-table-wrapper {
+        overflow-x: visible; /* No horizontal scroll on PC */
+    }
+    .gtr-container-f7h9k2 td:last-child {
+        display: table-cell !important; /* Ensure checkbox column is visible on PC */
+    }
+}

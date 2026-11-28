@@ -1,0 +1,118 @@
+
+    .gtr-container-x7y3z9 {
+      font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    .gtr-container-x7y3z9 p {
+      text-align: left;
+      font-size: 14px;
+      margin-top: 0;
+      margin-bottom: 1em;
+    }
+
+    .gtr-container-x7y3z9 .gtr-table-wrapper-x7y3z9 {
+      overflow-x: auto;
+      margin-top: 20px;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gtr-container-x7y3z9 table {
+      width: 100%;
+      border-collapse: collapse;
+      border-spacing: 0;
+      min-width: 600px;
+      border: 1px solid #D0D0D0 !important;
+    }
+
+    .gtr-container-x7y3z9 th,
+    .gtr-container-x7y3z9 td {
+      padding: 12px 15px;
+      text-align: left;
+      vertical-align: middle;
+      font-size: 14px;
+      border: 1px solid #D0D0D0 !important;
+      word-break: normal;
+      overflow-wrap: normal;
+    }
+
+    .gtr-container-x7y3z9 th {
+      background-color: rgba(0, 0, 255, 0.08);
+      color: #0000FF;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .gtr-container-x7y3z9 tr:nth-child(even) {
+      background-color: rgba(0, 0, 255, 0.02);
+    }
+
+    .gtr-container-x7y3z9 tr:hover {
+      background-color: rgba(0, 0, 255, 0.05);
+    }
+
+    .gtr-container-x7y3z9 label {
+      display: inline-block;
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+
+    .gtr-container-x7y3z9 input[type="checkbox"] {
+      margin: 0;
+      padding: 0;
+      overflow: visible;
+      box-sizing: border-box;
+      vertical-align: middle;
+    }
+
+    .gtr-container-x7y3z9 button {
+      box-sizing: border-box;
+      border-radius: 4px;
+      margin: 0;
+      overflow: visible;
+      text-transform: none;
+      appearance: none;
+      display: inline-block;
+      vertical-align: middle;
+      border: 1px solid transparent;
+      transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .gtr-container-x7y3z9 button.btn-link {
+      color: #0000FF;
+      text-decoration: underline dotted;
+      text-decoration-color: rgba(0, 0, 255, 0.5);
+      text-underline-offset: 0.35rem;
+      padding: 0;
+      background: none;
+      border: none;
+    }
+
+    .gtr-container-x7y3z9 button.btn-link:hover {
+      color: #0000CC;
+      text-decoration-color: #0000CC;
+    }
+
+    .gtr-container-x7y3z9 .checkbox-head,
+    .gtr-container-x7y3z9 .checkbox-col-fsu {
+      display: none !important;
+    }
+
+    @media (min-width: 768px) {
+      .gtr-container-x7y3z9 .checkbox-head,
+      .gtr-container-x7y3z9 .checkbox-col-fsu {
+        display: table-cell !important;
+      }
+      .gtr-container-x7y3z9 table {
+        min-width: auto;
+      }
+    }
+  

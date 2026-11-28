@@ -1,0 +1,95 @@
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> {
+  font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> p {
+  text-align: left;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> .gtr-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  min-width: 600px;
+  border: 1px solid #ccc !important;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> th,
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> td {
+  padding: 12px 15px;
+  text-align: left;
+  vertical-align: middle;
+  border: 1px solid #ccc !important;
+  font-size: 14px;
+  word-break: normal;
+  overflow-wrap: normal;
+  box-sizing: border-box;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> th {
+  font-weight: bold;
+  color: #0056b3;
+  background-color: #e9ecef;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> tr:hover {
+  background-color: #e0f2f7;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> label {
+  display: inline-block;
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> input[type="checkbox"] {
+  margin: 0;
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> {
+    padding: 15px;
+  }
+
+  .gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> th,
+  .gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> td {
+    padding: 10px;
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 768px) {
+  .gtr-container-<?php echo substr(md5(mt_rand()), 0, 6); ?> table {
+    min-width: unset;
+  }
+}

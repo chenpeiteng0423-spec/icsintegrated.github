@@ -1,0 +1,98 @@
+
+    .gtr-container-7f2d4e {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.6;
+        color: #333333;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .gtr-container-7f2d4e p {
+        text-align: left !important;
+        margin: 0 0 10px 0;
+    }
+
+    .gtr-container-7f2d4e a {
+        color: #0000FF;
+        text-decoration: none;
+    }
+
+    .gtr-container-7f2d4e a:hover {
+        color: #0000CC;
+        text-decoration: underline;
+    }
+
+    .gtr-container-7f2d4e .gtr-table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .gtr-container-7f2d4e table {
+        width: 100%;
+        border-collapse: collapse;
+        border-spacing: 0;
+        min-width: 300px;
+        border: 1px solid #CCCCCC !important;
+    }
+
+    .gtr-container-7f2d4e th,
+    .gtr-container-7f2d4e td {
+        padding: 12px 15px;
+        text-align: left;
+        vertical-align: top;
+        border: 1px solid #CCCCCC !important;
+        font-size: 14px;
+        word-break: normal;
+        overflow-wrap: normal;
+    }
+
+    .gtr-container-7f2d4e th {
+        font-weight: bold;
+        background-color: #E0E0FF;
+        color: #0000FF;
+        white-space: nowrap;
+    }
+
+    .gtr-container-7f2d4e tbody tr:nth-child(even) {
+        background-color: #F9F9F9;
+    }
+
+    .gtr-container-7f2d4e ul {
+        margin: 0;
+        padding: 0;
+        list-style: none !important;
+    }
+
+    .gtr-container-7f2d4e ul li {
+        list-style: none !important;
+        position: relative;
+        padding-left: 1.2em;
+        margin-bottom: 5px;
+    }
+
+    .gtr-container-7f2d4e ul li:last-child {
+        margin-bottom: 0;
+    }
+
+    .gtr-container-7f2d4e ul li::before {
+        content: "•" !important;
+        position: absolute !important;
+        left: 0 !important;
+        color: #0000FF;
+        font-size: 1.2em;
+        line-height: 1;
+        top: 0;
+    }
+
+    @media (min-width: 768px) {
+        .gtr-container-7f2d4e {
+            padding: 20px;
+        }
+
+        .gtr-container-7f2d4e th,
+        .gtr-container-7f2d4e td {
+            padding: 15px 20px;
+        }
+    }

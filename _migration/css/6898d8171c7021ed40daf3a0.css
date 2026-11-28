@@ -1,0 +1,13 @@
+
+	.f_header_main .select_language div:hover{
+		color: #c00;
+    text-decoration: underline;
+	}
+	.f_header_main #p_l dt:before{
+		background:none;
+
+	}
+	.f_header_main #p_l dt{
+		    padding-left: 10px;
+			background:none
+	}

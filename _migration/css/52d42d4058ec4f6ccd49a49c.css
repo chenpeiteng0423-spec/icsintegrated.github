@@ -1,0 +1,90 @@
+
+    /* Unique root class for encapsulation */
+    .gtr-container-p7q2r1 {
+        font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+        color: #333333;
+        line-height: 1.6;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .gtr-container-p7q2r1 p {
+        text-align: left !important;
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .gtr-container-p7q2r1 .gtr-section {
+        margin-bottom: 25px;
+        background-color: #F7F9FC;
+        border-radius: 8px;
+        padding: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .gtr-container-p7q2r1 .gtr-section-title {
+        font-size: 18px;
+        font-weight: bold;
+        color: #0000FF;
+        margin-bottom: 15px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #D0D0FF;
+        text-align: left;
+    }
+
+    .gtr-container-p7q2r1 .gtr-table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .gtr-container-p7q2r1 table {
+        width: 100%;
+        border-collapse: collapse !important;
+        border-spacing: 0 !important;
+        margin-bottom: 0;
+        min-width: 300px;
+    }
+
+    .gtr-container-p7q2r1 th,
+    .gtr-container-p7q2r1 td {
+        padding: 12px 15px !important;
+        text-align: left !important;
+        vertical-align: top !important;
+        border: 1px solid #E0E0E0 !important;
+        font-size: 14px;
+        word-break: normal;
+        overflow-wrap: normal;
+    }
+
+    .gtr-container-p7q2r1 th {
+        background-color: #EBF2FF !important;
+        font-weight: bold !important;
+        color: #0000FF;
+        white-space: nowrap;
+    }
+
+    .gtr-container-p7q2r1 tbody tr:nth-child(even) {
+        background-color: #FDFEFF;
+    }
+
+    @media (min-width: 768px) {
+        .gtr-container-p7q2r1 {
+            padding: 25px;
+        }
+
+        .gtr-container-p7q2r1 .gtr-section {
+            margin-bottom: 35px;
+            padding: 25px 30px;
+        }
+
+        .gtr-container-p7q2r1 .gtr-section-title {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .gtr-container-p7q2r1 th,
+        .gtr-container-p7q2r1 td {
+            padding: 14px 20px !important;
+        }
+    }

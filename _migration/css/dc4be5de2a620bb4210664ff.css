@@ -1,0 +1,72 @@
+.pd-container {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.5;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.pd-heading {
+    font-size: 18px !important;
+    font-weight: bold;
+    color: #222;
+    margin: 20px 0 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.pd-subheading {
+    font-size: 16px !important;
+    font-weight: bold;
+    color: #444;
+    margin: 15px 0 8px 0;
+}
+
+.pd-specs {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+}
+
+.pd-specs tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+.pd-specs td {
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    font-size: 14px !important;
+}
+
+.pd-specs td:first-child {
+    font-weight: bold;
+    width: 40%;
+}
+
+.pd-chip {
+    display: inline-block;
+    background-color: #f0f0f0;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 16px !important;
+    margin-bottom: 15px;
+}
+
+.pd-note {
+    font-size: 13px !important;
+    color: #666;
+    font-style: italic;
+    margin: 5px 0;
+}
+
+.pd-link {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.pd-link:hover {
+    text-decoration: underline;
+}

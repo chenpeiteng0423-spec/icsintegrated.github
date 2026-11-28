@@ -1,0 +1,188 @@
+
+.gtr-prod-attrs-7f8e9d {
+    font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    padding: 16px;
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+.gtr-prod-attrs-7f8e9d p {
+    text-align: left !important;
+    margin-bottom: 1em;
+}
+
+.gtr-prod-attrs-7f8e9d a {
+    color: #0000FF;
+    text-decoration: none;
+}
+
+.gtr-prod-attrs-7f8e9d a:hover {
+    text-decoration: underline;
+    color: #0000CC;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0000FF;
+    padding: 0 16px;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 16px;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-checkbox-item {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-checkbox-item input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 1px solid #CCCCCC;
+    border-radius: 3px;
+    margin-right: 8px;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-checkbox-item input[type="checkbox"]:checked {
+    background-color: #0000FF;
+    border-color: #0000FF;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-checkbox-item input[type="checkbox"]:checked::before {
+    content: "✔";
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+    color: #FFFFFF;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-checkbox-item span {
+    font-size: 14px;
+    color: #333333;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-table-wrapper {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.gtr-prod-attrs-7f8e9d table {
+    width: 100%;
+    border-collapse: collapse !important;
+    border-spacing: 0 !important;
+    min-width: 600px;
+}
+
+.gtr-prod-attrs-7f8e9d table,
+.gtr-prod-attrs-7f8e9d th,
+.gtr-prod-attrs-7f8e9d td {
+    border: 1px solid #CCCCCC !important;
+    padding: 10px 15px !important;
+    text-align: left !important;
+    vertical-align: top !important;
+    font-size: 14px !important;
+}
+
+.gtr-prod-attrs-7f8e9d th {
+    background-color: #F0F0F0 !important;
+    font-weight: bold !important;
+    color: #333333 !important;
+}
+
+.gtr-prod-attrs-7f8e9d tbody tr:nth-child(even) {
+    background-color: #FAFAFA;
+}
+
+.gtr-prod-attrs-7f8e9d td {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-attribute-name {
+    font-weight: bold;
+    color: #0000FF;
+    margin-bottom: 5px;
+    flex-shrink: 0;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-attribute-value {
+    word-wrap: break-word;
+    flex-grow: 1;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-attribute-value div {
+    margin-bottom: 3px;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-attribute-value div:last-child {
+    margin-bottom: 0;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-help-button {
+    background: none;
+    border: none;
+    color: #0000FF;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 5px;
+    padding: 0;
+    vertical-align: middle;
+}
+
+.gtr-prod-attrs-7f8e9d .gtr-help-button:hover {
+    text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+    .gtr-prod-attrs-7f8e9d .gtr-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .gtr-prod-attrs-7f8e9d .gtr-checkbox-group {
+        flex-direction: row;
+        padding: 0;
+    }
+
+    .gtr-prod-attrs-7f8e9d td {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .gtr-prod-attrs-7f8e9d .gtr-attribute-name {
+        width: 50%;
+        margin-bottom: 0;
+        margin-right: 10px;
+    }
+
+    .gtr-prod-attrs-7f8e9d .gtr-attribute-value {
+        width: 50%;
+    }
+}

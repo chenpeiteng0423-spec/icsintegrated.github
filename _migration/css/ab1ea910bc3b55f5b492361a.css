@@ -1,0 +1,64 @@
+.pd-container {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.4;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.pd-heading {
+    font-size: 18px !important;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 20px 0 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.pd-title {
+    font-size: 20px !important;
+    font-weight: bold;
+    color: #1a5276;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.pd-specs-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px !important;
+}
+
+.pd-specs-table td {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    vertical-align: top;
+}
+
+.pd-specs-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.pd-specs-label {
+    font-weight: bold;
+    width: 40%;
+    color: #2c3e50;
+}
+
+.pd-specs-value {
+    width: 60%;
+}
+
+.pd-link {
+    color: #2980b9;
+    text-decoration: none;
+}
+
+.pd-link:hover {
+    text-decoration: underline;
+}
+
+.pd-section {
+    margin-bottom: 25px;
+}

@@ -1,0 +1,15 @@
+.gtr-container-e7f8g9 {
+    font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.gtr-container-e7f8g9 img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}

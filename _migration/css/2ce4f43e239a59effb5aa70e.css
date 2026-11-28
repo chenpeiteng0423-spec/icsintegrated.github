@@ -1,0 +1,32 @@
+
+.gtr-container-ab7c9d {
+    font-family: Verdana, Helvetica, "Times New Roman", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    padding: 15px;
+}
+
+.gtr-container-ab7c9d .gtr-heading {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 20px 0 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.gtr-container-ab7c9d p {
+    margin-bottom: 15px;
+    text-align: left !important;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+
+@media (min-width: 768px) {
+    .gtr-container-ab7c9d {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 25px;
+    }
+}
