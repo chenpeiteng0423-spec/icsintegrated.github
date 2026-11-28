@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Request a Quote | NeoChip</title>
+  <link rel="icon" href="assets/neochip.webp">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/rfq.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./" aria-label="NeoChip home"><img src="assets/neochip.webp" alt=""><span>NeoChip<small>COMPONENT SOURCING</small></span></a>
+      <nav aria-label="Primary"><a href="./">Home</a><a href="catalog.html">Components</a><a href="./#about">About</a></nav>
+      <a class="button primary" href="rfq.html" aria-current="page">Request a quote <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-intro"><div class="wrap"><p class="eyebrow on-dark"><span></span> CONTACT SALES</p><h1>Request a quote</h1><p>Share your part numbers and quantities with the NeoChip team.</p></div></div>
+    <div class="wrap rfq">
+      <section aria-labelledby="rfq-title">
+        <h2 id="rfq-title">Prepare your email</h2>
+        <p>The draft opens in your email app. Review it, attach your BOM if needed, and send it from there.</p>
+        <noscript><p>Enable JavaScript to prepare a draft, or use the sales email address on this page.</p></noscript>
+        <form id="rfq-form" hidden>
+          <div class="field-grid">
+            <label>Your name<input id="name" autocomplete="name" required maxlength="100"></label>
+            <label><span class="field-name">Company <span class="optional">(optional)</span></span><input id="company" autocomplete="organization" maxlength="120"></label>
+          </div>
+          <label>Part numbers and quantities<textarea id="parts" required rows="4" maxlength="700" placeholder="E.g. ADM485ARZ × 500"></textarea></label>
+          <label><span class="field-name">Additional requirements <span class="optional">(optional)</span></span><textarea id="notes" rows="3" maxlength="700" placeholder="Date code, packaging or delivery destination"></textarea></label>
+          <button class="button primary" type="submit">Open email draft <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+      <aside class="sales">
+        <h2>Sales contact</h2>
+        <p>HK NeoChip Technology Limited</p>
+        <a class="text-link" href="mailto:linwei@neochiphk.com">linwei@neochiphk.com</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>HK NeoChip Technology Limited</span><div><a href="catalog.html">Components</a><a href="mailto:linwei@neochiphk.com">linwei@neochiphk.com</a></div></div></footer>
+</body>
+</html>
