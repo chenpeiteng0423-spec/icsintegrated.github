@@ -159,8 +159,11 @@ a.rfq-btn:hover, button.btn-primary:hover { background: #0058b2 !important; }
   .f_header_main .header_other_detail { max-width: 100%; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  @view-transition { navigation: auto; }
-  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 170ms; }
+  .migration-hero-intro, .migration-search { animation: migration-appear 170ms ease-out; }
+}
+@keyframes migration-appear {
+  from { opacity: .75; }
+  to { opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
