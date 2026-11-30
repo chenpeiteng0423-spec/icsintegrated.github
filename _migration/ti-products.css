@@ -1,0 +1,28 @@
+.ti-crumb, .ti-group-nav { display: flex; gap: 8px 16px; flex-wrap: wrap; font-size: .875rem; }
+.ti-crumb { margin-bottom: 22px; }
+.ti-crumb a, .ti-reference-links a, .ti-group-nav a { color: var(--accent); text-decoration: underline; }
+.ti-detail .nc-intro h1 { overflow-wrap: anywhere; }
+.ti-detail-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); gap: 20px; align-items: start; }
+.ti-panel { padding: clamp(16px, 3vw, 28px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
+.ti-panel + .ti-panel { margin-top: 16px; }
+.ti-panel h2 { font-size: clamp(1.2rem, 2.6vw, 1.55rem); line-height: 1.25; font-weight: 680; margin: 0 0 12px; }
+.ti-panel p { color: var(--muted); max-width: 68ch; line-height: 1.6; }
+.ti-specs { width: 100%; border-collapse: collapse; table-layout: fixed; margin-bottom: 16px; }
+.ti-specs :is(th,td) { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: start; overflow-wrap: anywhere; }
+.ti-specs th { width: 43%; background: var(--canvas); font-weight: 650; }
+.ti-reference-links { display: grid; gap: 5px; margin-top: 12px; }
+.ti-rfq { display: grid; gap: 8px; margin: 16px 0; }
+.ti-rfq label { font-weight: 650; }
+.ti-rfq input { min-height: 44px; width: 100%; padding: 6px 12px; background: var(--canvas); border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+.ti-rfq button { cursor: pointer; justify-self: start; font-family: inherit; }
+.ti-order-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr)); gap: 8px; }
+.ti-order-list a { display: grid; gap: 3px; height: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font-weight: 680; color: var(--ink); overflow-wrap: anywhere; }
+.ti-order-list a:hover { border-color: var(--accent); color: var(--accent); }
+.ti-order-list span { font-size: .88rem; font-weight: 400; color: var(--muted); }
+.classify_ic_99710 #ti-order-codes { margin: 0 0 20px; }
+.ti-group { margin-top: 16px; scroll-margin-top: 72px; }
+.ti-group h3 { margin: 0 0 8px; font-size: 1rem; font-weight: 650; }
+@media (max-width: 720px) {
+  .ti-detail-layout { grid-template-columns: minmax(0, 1fr); }
+  .ti-detail-layout > .ti-panel { grid-row: 1; }
+}
