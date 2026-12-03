@@ -23,6 +23,13 @@
 .ti-group { margin-top: 16px; scroll-margin-top: 72px; }
 .ti-group h3 { margin: 0 0 8px; font-size: 1rem; font-weight: 650; }
 @media (max-width: 720px) {
-  .ti-detail-layout { grid-template-columns: minmax(0, 1fr); }
+  .ti-crumb { gap: 2px 12px; margin-bottom: 12px; }
+  .ti-crumb a { display: inline-flex; align-items: center; min-height: 32px; }
+  .ti-detail-layout { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .ti-detail-layout > .ti-panel { grid-row: 1; }
+  .ti-specs :is(th,td) { padding: 9px 8px; font-size: .88rem; }
+  .ti-rfq { grid-template-columns: minmax(75px, .8fr) minmax(0, 1.2fr); align-items: stretch; }
+  .ti-rfq label { grid-column: 1 / -1; }
+  .ti-rfq button { min-height: 44px; text-align: center; justify-self: stretch; }
+  .ti-rfq input { font-size: 16px; }
 }
