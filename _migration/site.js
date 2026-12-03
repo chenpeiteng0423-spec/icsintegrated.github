@@ -2,6 +2,13 @@
 
 const script = document.currentScript;
 const root = new URL(script.dataset.root, document.baseURI);
+for (const [rel, filename] of [["icon", "favicon.ico"], ["apple-touch-icon", "apple-touch-icon.png"]]) {
+  if (document.head.querySelector(`link[rel~="${rel}"]`)) continue;
+  const link = document.createElement("link");
+  link.rel = rel;
+  link.href = new URL(filename, root);
+  document.head.append(link);
+}
 const params = new URLSearchParams(location.search);
 const query = (params.get("keyword") || "").trim().slice(0, 100);
 const language = document.documentElement.lang.split("-")[0];
